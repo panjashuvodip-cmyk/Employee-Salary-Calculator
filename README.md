@@ -9,6 +9,19 @@ A beginner-friendly Python Flask project that calculates an employee's salary an
 - PF and other deduction calculations
 - Gross salary and net salary summary
 - Responsive browser interface
+- Separate Python modules to make teamwork and maintenance easier
+
+## Team contribution plan
+
+The project is divided into three meaningful programming modules:
+
+| Team member | File(s) | Responsibility |
+| --- | --- | --- |
+| Member 1 | `employee.py` | Collecting and validating employee details |
+| Member 2 | `salary.py` | Allowance, overtime, deduction, gross salary and net salary calculations |
+| Member 3 | `app.py`, `templates/index.html` | Flask application, browser form, displaying results and integrating the modules |
+
+Each member should understand, test, and commit their own actual work using their own GitHub account. Contributions should be based on meaningful work, not artificial line-count padding.
 
 ## Salary rules
 - HRA: 20% of basic salary
@@ -27,11 +40,11 @@ These are example project rules and should be adjusted to match an employer's ac
 ## Run locally
 1. Clone or download this repository.
 2. Open the project folder in VS Code.
-3. Install Flask:
+3. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-4. Start the app:
+4. Start the application:
    ```bash
    python app.py
    ```
@@ -41,6 +54,8 @@ These are example project rules and should be adjusted to match an employer's ac
 ```
 Employee-Salary-Calculator/
 ├── app.py
+├── employee.py
+├── salary.py
 ├── requirements.txt
 ├── README.md
 └── templates/
