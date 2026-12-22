@@ -1,6 +1,6 @@
-"""Salary calculations for the Employee Salary Calculator.
+"""Salary calculation logic for the Employee Salary Calculator.
 
-Team Member 2: Subhadip Panja — allowances, deductions, and salary calculations.
+Individual contribution: Subhadip Panja — allowances, deductions, and salary calculations.
 """
 
 import math
@@ -24,13 +24,10 @@ def calculate_salary(employee, basic_salary, overtime_hours):
     medical = basic_salary * MEDICAL_PERCENT / 100
     other_allowance = basic_salary * OTHER_ALLOWANCE_PERCENT / 100
     overtime_pay = overtime_hours * OVERTIME_HOURLY_RATE
-
     pf = basic_salary * PF_PERCENT / 100
     other_deduction = basic_salary * OTHER_DEDUCTION_PERCENT / 100
 
-    gross_salary = (
-        basic_salary + hra + medical + other_allowance + overtime_pay
-    )
+    gross_salary = basic_salary + hra + medical + other_allowance + overtime_pay
     total_deductions = pf + other_deduction
     net_salary = max(0, gross_salary - total_deductions)
 
