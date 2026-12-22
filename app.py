@@ -1,6 +1,6 @@
 """Flask web application for the Employee Salary Calculator.
 
-Team Member 3: web form, route handling, and integration of project modules.
+Team Member 3: Sourav Mondal — web form, route handling, and integration.
 """
 
 import math
