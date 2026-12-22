@@ -3,6 +3,8 @@
 Team Member 2: allowances, deductions, and salary statement calculations.
 """
 
+import math
+
 HRA_PERCENT = 20
 MEDICAL_PERCENT = 10
 OTHER_ALLOWANCE_PERCENT = 5
@@ -13,10 +15,10 @@ OVERTIME_HOURLY_RATE = 250
 
 def calculate_salary(employee, basic_salary, overtime_hours):
     """Return a complete salary statement for one employee."""
-    if basic_salary <= 0:
-        raise ValueError("Basic salary must be greater than zero.")
-    if overtime_hours < 0:
-        raise ValueError("Overtime hours cannot be negative.")
+    if not math.isfinite(basic_salary) or basic_salary <= 0:
+        raise ValueError("Basic salary must be a positive finite number.")
+    if not math.isfinite(overtime_hours) or overtime_hours < 0:
+        raise ValueError("Overtime hours must be a non-negative finite number.")
 
     hra = basic_salary * HRA_PERCENT / 100
     medical = basic_salary * MEDICAL_PERCENT / 100
