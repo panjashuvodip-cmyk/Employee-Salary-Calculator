@@ -1,6 +1,6 @@
 """Salary calculations for the Employee Salary Calculator.
 
-Team Member 2: allowances, deductions, and salary statement calculations.
+Team Member 2: Subhadip Panja — allowances, deductions, and salary calculations.
 """
 
 import math
