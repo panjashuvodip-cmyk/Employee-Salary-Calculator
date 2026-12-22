@@ -1,6 +1,6 @@
 """Employee details collection and validation.
 
-Team Member 1: employee information and input validation.
+Team Member 1: Sumanta Das — employee information and input validation.
 """
 
 
