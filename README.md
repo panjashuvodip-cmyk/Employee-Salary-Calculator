@@ -16,9 +16,9 @@ A beginner-friendly Python Flask project that calculates an employee's salary an
 
 | Team member | File(s) | Responsibility |
 | --- | --- | --- |
-| Member 1 | `employee.py` | Collecting and validating employee details |
-| Member 2 | `salary.py` | Allowance, overtime, deduction, gross salary and net salary calculations |
-| Member 3 | `app.py`, `templates/index.html` | Flask application, browser form, displaying results and integrating the modules |
+| Sumanta Das (Member 1) | `employee.py` | Collecting and validating employee details |
+| Subhadip Panja (Member 2) | `salary.py` | Allowance, overtime, deduction, gross salary and net salary calculations |
+| Sourav Mondal (Member 3) | `app.py`, `templates/index.html` | Flask application, browser form, displaying results and integrating the modules |
 
 Each member should understand, test, and commit their own actual work using their own GitHub account. Contributions should be based on meaningful work, not artificial line-count padding.
 
